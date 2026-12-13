@@ -1,0 +1,5 @@
+trade_id,counterparty,currency,amount,settlement_date,settlement_status,exception_reason
+BAD-001,Demo Bank,USD,NaN,2026-12-10,PENDING,NONE
+BAD-002,Demo Bank,EUR,-10,2026-12-10,FAILED,UNMATCHED
+BAD-003,Demo Bank,GBP,100,2026-99-99,PENDING,NONE
+BAD-004,Demo Bank,usd,10,2026-12-10,PENDING,NONE
